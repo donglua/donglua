@@ -1,0 +1,87 @@
+<svg width="420" height="196" viewBox="0 0 420 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="donglua Top Languages">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --border: #d0d7de;
+      --title: #0969da;
+      --text: #1f2328;
+      --muted: #656d76;
+      --pill-bg: #f6f8fa;
+      --track: #eaeef2;
+      --accent: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --border: #30363d;
+        --title: #58a6ff;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --pill-bg: #161b22;
+        --track: #21262d;
+        --accent: #58a6ff;
+      }
+    }
+    .card { fill: var(--bg); stroke: var(--border); stroke-width: 1; }
+    .tile { fill: var(--pill-bg); }
+    .title {
+      font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: var(--title);
+    }
+    .subtitle {
+      font: 500 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: var(--muted);
+    }
+    .label {
+      font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: var(--muted);
+    }
+    .value {
+      font: 700 15px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: var(--text);
+    }
+    .lang-name {
+      font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: var(--text);
+    }
+    .lang-pct {
+      font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: var(--muted);
+    }
+  </style>
+  <rect class="card" x="0.5" y="0.5" width="419" height="195" rx="10" />
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="24" y="52" width="372" height="10" rx="5" />
+    </clipPath>
+  </defs>
+  <text class="title" x="24" y="32">Top Languages</text>
+  <text class="subtitle" x="396" y="32" text-anchor="end">@donglua · non-fork repos</text>
+  <rect x="24" y="52" width="372" height="10" rx="5" fill="var(--track)" />
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="24.00" y="52" width="209.73" height="10" fill="#b07219" />
+    <rect x="233.73" y="52" width="68.61" height="10" fill="#f34b7d" />
+    <rect x="302.33" y="52" width="33.62" height="10" fill="#555555" />
+    <rect x="335.96" y="52" width="26.18" height="10" fill="#dea584" />
+    <rect x="362.14" y="52" width="20.30" height="10" fill="#A97BFF" />
+    <rect x="382.44" y="52" width="13.56" height="10" fill="#F05138" />
+  </g>
+  <circle cx="29" cy="84" r="5" fill="#b07219" />
+  <text class="lang-name" x="41" y="88">Java</text>
+  <text class="lang-pct" x="198" y="88" text-anchor="end">56.4%</text>
+  <circle cx="221" cy="84" r="5" fill="#f34b7d" />
+  <text class="lang-name" x="233" y="88">C++</text>
+  <text class="lang-pct" x="390" y="88" text-anchor="end">18.4%</text>
+  <circle cx="29" cy="116" r="5" fill="#555555" />
+  <text class="lang-name" x="41" y="120">C</text>
+  <text class="lang-pct" x="198" y="120" text-anchor="end">9.0%</text>
+  <circle cx="221" cy="116" r="5" fill="#dea584" />
+  <text class="lang-name" x="233" y="120">Rust</text>
+  <text class="lang-pct" x="390" y="120" text-anchor="end">7.0%</text>
+  <circle cx="29" cy="148" r="5" fill="#A97BFF" />
+  <text class="lang-name" x="41" y="152">Kotlin</text>
+  <text class="lang-pct" x="198" y="152" text-anchor="end">5.5%</text>
+  <circle cx="221" cy="148" r="5" fill="#F05138" />
+  <text class="lang-name" x="233" y="152">Swift</text>
+  <text class="lang-pct" x="390" y="152" text-anchor="end">3.6%</text>
+</svg>

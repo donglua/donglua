@@ -1,0 +1,79 @@
+<svg width="420" height="196" viewBox="0 0 420 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="鲁大师 GitHub Stats">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --border: #d0d7de;
+      --title: #0969da;
+      --text: #1f2328;
+      --muted: #656d76;
+      --pill-bg: #f6f8fa;
+      --track: #eaeef2;
+      --accent: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --border: #30363d;
+        --title: #58a6ff;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --pill-bg: #161b22;
+        --track: #21262d;
+        --accent: #58a6ff;
+      }
+    }
+    .card { fill: var(--bg); stroke: var(--border); stroke-width: 1; }
+    .tile { fill: var(--pill-bg); }
+    .title {
+      font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: var(--title);
+    }
+    .subtitle {
+      font: 500 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: var(--muted);
+    }
+    .label {
+      font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: var(--muted);
+    }
+    .value {
+      font: 700 15px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: var(--text);
+    }
+    .lang-name {
+      font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: var(--text);
+    }
+    .lang-pct {
+      font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: var(--muted);
+    }
+  </style>
+  <rect class="card" x="0.5" y="0.5" width="419" height="195" rx="10" />
+  <text class="title" x="24" y="32">鲁大师&#x27;s GitHub Stats</text>
+  <text class="subtitle" x="396" y="32" text-anchor="end">@donglua</text>
+  <rect class="tile" x="24" y="54" width="180" height="40" rx="7" />
+  <circle cx="38" cy="68" r="3.5" fill="#f59e0b" />
+  <text class="label" x="48" y="72">Total Stars</text>
+  <text class="value" x="38" y="88">2,938</text>
+  <rect class="tile" x="216" y="54" width="180" height="40" rx="7" />
+  <circle cx="230" cy="68" r="3.5" fill="#22c55e" />
+  <text class="label" x="240" y="72">Commits (1Y)</text>
+  <text class="value" x="230" y="88">1,449</text>
+  <rect class="tile" x="24" y="100" width="180" height="40" rx="7" />
+  <circle cx="38" cy="114" r="3.5" fill="#8b5cf6" />
+  <text class="label" x="48" y="118">Pull Requests</text>
+  <text class="value" x="38" y="134">39</text>
+  <rect class="tile" x="216" y="100" width="180" height="40" rx="7" />
+  <circle cx="230" cy="114" r="3.5" fill="#06b6d4" />
+  <text class="label" x="240" y="118">Public Repos</text>
+  <text class="value" x="230" y="134">61</text>
+  <rect class="tile" x="24" y="146" width="180" height="40" rx="7" />
+  <circle cx="38" cy="160" r="3.5" fill="#ec4899" />
+  <text class="label" x="48" y="164">Followers</text>
+  <text class="value" x="38" y="180">246</text>
+  <rect class="tile" x="216" y="146" width="180" height="40" rx="7" />
+  <circle cx="230" cy="160" r="3.5" fill="#3b82f6" />
+  <text class="label" x="240" y="164">Issues</text>
+  <text class="value" x="230" y="180">5</text>
+</svg>
