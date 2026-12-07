@@ -59,7 +59,7 @@
   <rect class="tile" x="216" y="54" width="180" height="40" rx="7" />
   <circle cx="230" cy="68" r="3.5" fill="#22c55e" />
   <text class="label" x="240" y="72">Commits (1Y)</text>
-  <text class="value" x="230" y="88">1,507</text>
+  <text class="value" x="230" y="88">1,546</text>
   <rect class="tile" x="24" y="100" width="180" height="40" rx="7" />
   <circle cx="38" cy="114" r="3.5" fill="#8b5cf6" />
   <text class="label" x="48" y="118">Pull Requests</text>
