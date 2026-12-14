@@ -59,29 +59,29 @@
   <text class="subtitle" x="396" y="32" text-anchor="end">@donglua · non-fork repos</text>
   <rect x="24" y="52" width="372" height="10" rx="5" fill="var(--track)" />
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="24.00" y="52" width="168.70" height="10" fill="#b07219" />
-    <rect x="192.70" y="52" width="84.01" height="10" fill="#dea584" />
-    <rect x="276.71" y="52" width="58.41" height="10" fill="#f34b7d" />
-    <rect x="335.12" y="52" width="27.04" height="10" fill="#555555" />
-    <rect x="362.16" y="52" width="17.52" height="10" fill="#3178c6" />
-    <rect x="379.68" y="52" width="16.32" height="10" fill="#A97BFF" />
+    <rect x="24.00" y="52" width="163.28" height="10" fill="#b07219" />
+    <rect x="187.28" y="52" width="90.23" height="10" fill="#dea584" />
+    <rect x="277.51" y="52" width="59.60" height="10" fill="#f34b7d" />
+    <rect x="337.11" y="52" width="26.15" height="10" fill="#555555" />
+    <rect x="363.27" y="52" width="16.94" height="10" fill="#3178c6" />
+    <rect x="380.21" y="52" width="15.79" height="10" fill="#A97BFF" />
   </g>
   <circle cx="29" cy="84" r="5" fill="#b07219" />
   <text class="lang-name" x="41" y="88">Java</text>
-  <text class="lang-pct" x="198" y="88" text-anchor="end">45.3%</text>
+  <text class="lang-pct" x="198" y="88" text-anchor="end">43.9%</text>
   <circle cx="221" cy="84" r="5" fill="#dea584" />
   <text class="lang-name" x="233" y="88">Rust</text>
-  <text class="lang-pct" x="390" y="88" text-anchor="end">22.6%</text>
+  <text class="lang-pct" x="390" y="88" text-anchor="end">24.3%</text>
   <circle cx="29" cy="116" r="5" fill="#f34b7d" />
   <text class="lang-name" x="41" y="120">C++</text>
-  <text class="lang-pct" x="198" y="120" text-anchor="end">15.7%</text>
+  <text class="lang-pct" x="198" y="120" text-anchor="end">16.0%</text>
   <circle cx="221" cy="116" r="5" fill="#555555" />
   <text class="lang-name" x="233" y="120">C</text>
-  <text class="lang-pct" x="390" y="120" text-anchor="end">7.3%</text>
+  <text class="lang-pct" x="390" y="120" text-anchor="end">7.0%</text>
   <circle cx="29" cy="148" r="5" fill="#3178c6" />
   <text class="lang-name" x="41" y="152">TypeScript</text>
-  <text class="lang-pct" x="198" y="152" text-anchor="end">4.7%</text>
+  <text class="lang-pct" x="198" y="152" text-anchor="end">4.6%</text>
   <circle cx="221" cy="148" r="5" fill="#A97BFF" />
   <text class="lang-name" x="233" y="152">Kotlin</text>
-  <text class="lang-pct" x="390" y="152" text-anchor="end">4.4%</text>
+  <text class="lang-pct" x="390" y="152" text-anchor="end">4.2%</text>
 </svg>
