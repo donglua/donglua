@@ -59,12 +59,12 @@
   <text class="subtitle" x="396" y="32" text-anchor="end">@donglua · non-fork repos</text>
   <rect x="24" y="52" width="372" height="10" rx="5" fill="var(--track)" />
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="24.00" y="52" width="151.85" height="10" fill="#b07219" />
-    <rect x="175.85" y="52" width="105.47" height="10" fill="#dea584" />
-    <rect x="281.32" y="52" width="59.43" height="10" fill="#f34b7d" />
-    <rect x="340.75" y="52" width="24.24" height="10" fill="#555555" />
-    <rect x="364.99" y="52" width="16.03" height="10" fill="#3178c6" />
-    <rect x="381.02" y="52" width="14.98" height="10" fill="#A97BFF" />
+    <rect x="24.00" y="52" width="151.73" height="10" fill="#b07219" />
+    <rect x="175.73" y="52" width="105.68" height="10" fill="#dea584" />
+    <rect x="281.41" y="52" width="59.38" height="10" fill="#f34b7d" />
+    <rect x="340.80" y="52" width="24.22" height="10" fill="#555555" />
+    <rect x="365.01" y="52" width="16.02" height="10" fill="#3178c6" />
+    <rect x="381.03" y="52" width="14.97" height="10" fill="#A97BFF" />
   </g>
   <circle cx="29" cy="84" r="5" fill="#b07219" />
   <text class="lang-name" x="41" y="88">Java</text>
